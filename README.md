@@ -8,7 +8,7 @@
 
 ## 📋 Sobre o Projeto
 
-O **Organizador Automático de Downloads** é uma ferramenta de automação Python que resolve um problema comum: a bagunça na pasta Downloads! 🤯
+O **Organizador Automático de Downloads** é uma ferramenta de automação Python que resolve um problema comum: a bagunça na pasta Downloads! 
 
 Este script categoriza automaticamente seus arquivos soltos por tipo (imagens, vídeos, documentos, etc.) criando uma estrutura organizada e limpa, **sem nunca mexer em arquivos que já estão organizados em pastas**.
 
